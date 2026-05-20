@@ -1,0 +1,4 @@
+build/
+*.swiftpkg
+.DS_Store
+.claude/
